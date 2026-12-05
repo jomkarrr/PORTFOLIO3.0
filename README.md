@@ -31,5 +31,5 @@ STATUS     : Open for high-impact roles, research collaborations & select engage
 
 ---
 > Last updated: 5 Dec 2026
-> Status: Actively maintained.
+> Status: Open for improvements.
 > Focus: Clean code & clear docs.
