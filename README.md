@@ -27,3 +27,9 @@ EDUCATION  : B.Tech (CSE) · VIT-AP
 STACK      : React 18 · TypeScript / JavaScript · Node.js · Vite · Tailwind CSS · Python · Java
 FOCUS      : Systems Architecture · AI & Data 
 STATUS     : Open for high-impact roles, research collaborations & select engagements
+```
+
+---
+> Last updated: 5 Dec 2026
+> Status: Actively maintained.
+> Focus: Clean code & clear docs.
